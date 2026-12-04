@@ -67,7 +67,7 @@
     }
   ],
   "Anderlecht": {
-    "updatedAt": "2026-12-03T05:41:39.204Z",
+    "updatedAt": "2026-12-04T06:24:38.142Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlement-taxe sur les agences de paris aux courses de chevaux",
@@ -571,7 +571,7 @@
     "prochainesTaxes": []
   },
   "Auderghem": {
-    "updatedAt": "2026-12-03T05:41:40.651Z",
+    "updatedAt": "2026-12-04T06:24:40.171Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
@@ -925,7 +925,7 @@
     "prochainesTaxes": []
   },
   "Berchem-Sainte-Agathe": {
-    "updatedAt": "2026-12-03T05:41:43.415Z",
+    "updatedAt": "2026-12-04T06:24:43.457Z",
     "reglementsEnVigueur": [
       {
         "titre": "Commerce : règlements, primes, taxes et redevances",
@@ -1633,7 +1633,7 @@
     "prochainesTaxes": []
   },
   "Ville de Bruxelles": {
-    "updatedAt": "2026-12-03T05:41:44.560Z",
+    "updatedAt": "2026-12-04T06:24:44.898Z",
     "reglementsEnVigueur": [
       {
         "titre": "Centimes additionnels à la taxe régionale sur les établissements d'hébergement touristique pour l'exercice 2027 - principe",
@@ -1921,27 +1921,27 @@
     "prochainesTaxes": []
   },
   "Etterbeek": {
-    "updatedAt": "2026-12-03T05:41:46.546Z",
+    "updatedAt": "2026-12-04T06:24:46.641Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous une rubrique 'emploi et commerce' inhabituelle : à vérifier que c'est bien la bonne page."
   },
   "Evere": {
-    "updatedAt": "2026-12-03T05:41:50.771Z",
+    "updatedAt": "2026-12-04T06:24:51.395Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous 'actualité' : pourrait être une brève plutôt que la liste complète des règlements."
   },
   "Forest": {
-    "updatedAt": "2026-12-03T05:41:54.459Z",
+    "updatedAt": "2026-12-04T06:24:55.731Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "HTTP 404 pour https://www.forest.brussels/fr/services-communaux/finances-communales/reglements-taxes"
   },
   "Ganshoren": {
-    "updatedAt": "2026-12-03T05:41:56.390Z",
+    "updatedAt": "2026-12-04T06:24:59.083Z",
     "reglementsEnVigueur": [
       {
         "titre": "Téléchargez les documents Taxes, redevances et impôts",
@@ -1955,7 +1955,7 @@
     "note": "Pas trouvé de page dédiée 'règlements-taxes' ; be.brussels renvoie vers publi.irisnet.be (non scrapable, cf. notes précédentes) pour cette commune."
   },
   "Ixelles": {
-    "updatedAt": "2026-12-03T05:41:57.673Z",
+    "updatedAt": "2026-12-04T06:25:00.819Z",
     "reglementsEnVigueur": [
       {
         "titre": "Ordonnance relative à l'établissement, au recouvrement et au contentieux en matière des taxes communales",
@@ -2249,20 +2249,20 @@
     "prochainesTaxes": []
   },
   "Jette": {
-    "updatedAt": "2026-12-03T05:41:59.233Z",
+    "updatedAt": "2026-12-04T06:25:03.638Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "low",
     "note": "Pas trouvé de sous-page 'taxes' précise ; page d'accueil seulement, à affiner."
   },
   "Koekelberg": {
-    "updatedAt": "2026-12-03T05:41:59.733Z",
+    "updatedAt": "2026-12-04T06:25:04.138Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "Le site officiel indique explicitement que les règlements ne sont consultables que sur rendez-vous au secrétariat communal (pas de publication en ligne). Aucune URL exploitable trouvée."
   },
   "Molenbeek-Saint-Jean": {
-    "updatedAt": "2026-12-03T05:42:03.025Z",
+    "updatedAt": "2026-12-04T06:25:07.298Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes et recettes",
@@ -2274,7 +2274,7 @@
     "prochainesTaxes": []
   },
   "Saint-Gilles": {
-    "updatedAt": "2026-12-03T05:42:06.898Z",
+    "updatedAt": "2026-12-04T06:25:10.635Z",
     "reglementsEnVigueur": [
       {
         "titre": "Liste des taxes",
@@ -2508,7 +2508,7 @@
     "prochainesTaxes": []
   },
   "Saint-Josse-ten-Noode": {
-    "updatedAt": "2026-12-03T05:42:07.992Z",
+    "updatedAt": "2026-12-04T06:25:11.988Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements & Taxes",
@@ -2750,7 +2750,7 @@
     "note": "URL FR devinée par analogie avec la version anglaise (sjtn.brussels/en/municipality/regulations-taxes) : à vérifier."
   },
   "Schaerbeek": {
-    "updatedAt": "2026-12-03T05:42:09.646Z",
+    "updatedAt": "2026-12-04T06:25:13.755Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes & Redevances",
@@ -2768,311 +2768,281 @@
     "prochainesTaxes": []
   },
   "Uccle": {
-    "updatedAt": "2026-12-03T05:42:20.641Z",
+    "updatedAt": "2026-12-04T06:25:24.752Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "fetch failed"
   },
   "Watermael-Boitsfort": {
-    "updatedAt": "2026-12-03T05:42:22.798Z",
+    "updatedAt": "2026-12-04T06:25:29.517Z",
     "reglementsEnVigueur": [
       {
-        "titre": "Impôts et taxes",
-        "url": "https://www.watermael-boitsfort.be/fr/je-trouve/impots-et-taxes#c0=nv4t0og0l",
-        "matiere": null,
-        "date": null
-      },
-      {
-        "titre": "Taxes, primes, redevances et règlements",
-        "url": "https://www.watermael-boitsfort.be/fr/vivre-a-watermael-boitsfort/taxes-et-reglements",
+        "titre": "Redevances",
+        "url": "https://watermael-boitsfort.be/ma-commune/redevances/",
         "matiere": null,
         "date": null
       },
       {
         "titre": "Taxes",
-        "url": "https://www.watermael-boitsfort.be/fr/vivre-a-watermael-boitsfort/taxes-et-reglements/taxes",
+        "url": "https://watermael-boitsfort.be/ma-commune/taxes/",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Primes",
-        "url": "https://www.watermael-boitsfort.be/fr/vivre-a-watermael-boitsfort/taxes-et-reglements/primes",
+        "titre": "Taxes, primes, redevances et règlements",
+        "url": "https://watermael-boitsfort.be/ma-commune-cat/taxes-primes-redevances-et-reglements/",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Redevances",
-        "url": "https://www.watermael-boitsfort.be/fr/vivre-a-watermael-boitsfort/taxes-et-reglements/redevances",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2026-06-16-taxe-sur-les-bornes-de-recharge-pour-vehicules-electriques-accessibles-au-public-2013-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Règlements",
-        "url": "https://www.watermael-boitsfort.be/fr/vivre-a-watermael-boitsfort/taxes-et-reglements/reglements",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2026-06-16-taxe-sur-les-surfaces-commerciales-inoccupees-2013-reglement-modification.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les bornes de recharge pour véhicules électriques accessibles au public – Règlement",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2026-06-16-taxe-sur-les-bornes-de-recharge-pour-vehicules-electriques-accessibles-au-public-2013-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2026-06-16-taxe-sur-les-agences-de-paris-aux-courses-de-chevaux-reglement-modification.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les surfaces commerciales inoccupées – Règlement - Modification",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2026-06-16-taxe-sur-les-surfaces-commerciales-inoccupees-2013-reglement-modification.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-immeubles-ayant-une-affectation-de-bureaux-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les agences de paris aux courses de chevaux - Règlement - Modification",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2026-06-16-taxe-sur-les-agences-de-paris-aux-courses-de-chevaux-reglement-modification.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-etablissements-bancaires-et-financiers-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les immeubles ayant une affectation de bureaux",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-immeubles-ayant-une-affectation-de-bureaux-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-distributeurs-automatiques-de-billets-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les établissements bancaires et financiers",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-etablissements-bancaires-et-financiers-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-antennes-de-telecommunications-d2019emissions-de-signaux-et-d2019echanges-d2019informations-par-voie-hertzienne-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les distributeurs automatiques de billets",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-distributeurs-automatiques-de-billets-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-bornes-de-recharge-pour-vehicules-electriques-en-voirie-2013-reglement-modification.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les antennes de télécommunications, d’émissions de signaux et d’échanges d’informations par voie hertzienne",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-antennes-de-telecommunications-d2019emissions-de-signaux-et-d2019echanges-d2019informations-par-voie-hertzienne-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-parkings-2013-reglement-modification.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les distributeurs de carburants liquides ou gazeux",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-distributeurs-de-carburants-liquides-ou-gazeux-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-agences-de-paris-aux-courses-de-chevaux-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les bornes de recharge pour véhicules électriques en voirie",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-bornes-de-recharge-pour-vehicules-electriques-en-voirie-2013-reglement-modification.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-le-colportage-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les parkings",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-parkings-2013-reglement-modification.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-la-distribution-a-domicile-de-feuilles-et-de-cartes-publicitaires-2013-reglement-1.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les agences de paris aux courses de chevaux",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-agences-de-paris-aux-courses-de-chevaux-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-le-mobilier-urbain-a-caractere-publicitaire-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur le colportage",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-le-colportage-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-panneaux-fixes-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur la distribution à domicile de feuilles et de cartes publicitaires ainsi que de catalogues et journaux contenant de la publicité lorsque ces imprimés sont non-adressés",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-la-distribution-a-domicile-de-feuilles-et-de-cartes-publicitaires-2013-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-le-placement-de-materiaux-conteneurs-cabines-materiel-et-objets-divers-sur-la-voie-publique-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur le mobilier urbain à caractère publicitaire",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-le-mobilier-urbain-a-caractere-publicitaire-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-secondes-residences-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les panneaux fixes",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-panneaux-fixes-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-surfaces-commerciales-inoccupees-2013-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Formulaire de déclaration",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2026-pf-fr.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-la-construction-la-reconstruction-et-la-transformation-de-batiments-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur le placement de matériaux, conteneurs, cabines, matériel et objets divers sur la voie publique",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-le-placement-de-materiaux-conteneurs-cabines-materiel-et-objets-divers-sur-la-voie-publique-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-la-delivrance-de-documents-administratifs-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les secondes résidences",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-secondes-residences-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-12-16-taxe-sur-les-services-funebres-reglement.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les surfaces commerciales inoccupées",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-surfaces-commerciales-inoccupees-2013-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-09-23-reglement-taxe-sur-les-bornes-de-recharge-pour-vehicules-electriques-en-voirie.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur la construction, la reconstruction et la transformation de bâtiments",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-la-construction-la-reconstruction-et-la-transformation-de-batiments-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2025-09-23-reglement-taxe-sur-les-parkings.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur la délivrance de documents administratifs",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-la-delivrance-de-documents-administratifs-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/cc-2024-12-16-centimes-additionnels-a-la-taxe-regionale-sur-les-etablissements-d2019hebergement-touristique-2013-exercice-2025.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les services funèbres",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-12-16-taxe-sur-les-services-funebres-reglement.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/cc-2024-12-16-reglement-relatif-a-la-taxe-additionnelle-a-limpot-des-personnes-physiques-exercice-2025-fixation-du-taux.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Règlement-taxe sur les bornes de recharge pour véhicules électriques en voirie",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-09-23-reglement-taxe-sur-les-bornes-de-recharge-pour-vehicules-electriques-en-voirie.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/cc-2024-12-16-taxe-sur-les-antennes-de-telecommunications-d2019emissions-de-signaux-et-d2019echanges-d2019informations-par-voie-hertzienne-reglement-modification.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Règlement-taxe sur les parkings",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2025-09-23-reglement-taxe-sur-les-parkings.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/cc-2023-12-19-taxe-sur-la-delivrance-de-documents-administratifs.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Centimes additionnels à la taxe régionale sur les établissements d’hébergement touristique – Exercice 2025.",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/cc-2024-12-16-centimes-additionnels-a-la-taxe-regionale-sur-les-etablissements-d2019hebergement-touristique-2013-exercice-2025.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/cc-2023-12-19-taxe-sur-les-antennes-de-telecommunications-d2019emissions-de-signaux-et-d2019echanges-d2019informations-par-voie-hertzienne-signe.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Règlement relatif à la taxe additionnelle à l'impôt des personnes physiques - Exercice 2025 - Fixation du taux.",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/reglements/fiscalite/cc-2024-12-16-reglement-relatif-a-la-taxe-additionnelle-a-limpot-des-personnes-physiques-exercice-2025-fixation-du-taux.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/cc-2023-10-17-taxe-sur-le-placement-de-materiaux-conteneurs-cabines-materiel-et-objets-divers-sur-la-voie-publique-1.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les antennes de télécommunications, d’émissions de signaux et d’échanges d’informations par voie hertzienne - Règlement - Modification.",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/cc-2024-12-16-taxe-sur-les-antennes-de-telecommunications-d2019emissions-de-signaux-et-d2019echanges-d2019informations-par-voie-hertzienne-reglement-modification.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/18-taxe-sur-les-incivilites-en-matiere-de-proprete-publique.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur la délivrance de documents administratifs",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/cc-2023-12-19-taxe-sur-la-delivrance-de-documents-administratifs.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/17-taxes-surfaces-commerciales-inoccupees.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les antennes de télécommunications, d’émissions de signaux et d’échanges d’informations par voie hertzienne",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/cc-2023-12-19-taxe-sur-les-antennes-de-telecommunications-d2019emissions-de-signaux-et-d2019echanges-d2019informations-par-voie-hertzienne-signe.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/9-taxes-sur-le-mobilier-urbain-a-caractere-publicitaire.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur le placement de matériaux, conteneurs, cabines, matériel et objets divers sur la voie publique",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/cc-2023-10-17-taxe-sur-le-placement-de-materiaux-conteneurs-cabines-materiel-et-objets-divers-sur-la-voie-publique.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/7-taxe-sur-les-secondes-residence.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les incivilités en matière de propreté publique",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/18-taxe-sur-les-incivilites-en-matiere-de-proprete-publique.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/2-taxe-sur-les-immeubles-ayant-une-affectation-de-bureaux.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les surfaces commerciales inoccupées",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/17-taxes-surfaces-commerciales-inoccupees.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/4-taxe-sur-les-etablissements-bancaires-et-financiers.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxes sur le mobilier urbain à caractère publicitaire",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/9-taxes-sur-le-mobilier-urbain-a-caractere-publicitaire.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/3-taxe-sur-les-distributeurs-de-carburants-liquides-ou-gazeux.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les secondes résidences",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/7-taxe-sur-les-secondes-residence.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/5-taxe-sur-les-distributeurs-automatiques-de-billets.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les immeubles ayant une affectation de bureaux",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/2-taxe-sur-les-immeubles-ayant-une-affectation-de-bureaux.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/10-taxe-sur-les-agences-de-paris-aux-courses-de-chevaux.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les établissements bancaires et financiers",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/4-taxe-sur-les-etablissements-bancaires-et-financiers.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/15-taxe-sur-le-colportage.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les distributeurs de carburants liquides ou gazeux",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/3-taxe-sur-les-distributeurs-de-carburants-liquides-ou-gazeux.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/16-taxe-sur-les-services-funebres.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les distributeurs automatiques de billets",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/5-taxe-sur-les-distributeurs-automatiques-de-billets.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/6-taxe-sur-les-panneaux-fixes.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur les agences de paris aux courses de chevaux",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/10-taxe-sur-les-agences-de-paris-aux-courses-de-chevaux.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/8-taxe-sur-la-distribution-a-domicile-de-feuilles-et-de-cartes-publicitaires-ainsi-que-de-catalogues-et-journaux-contenant-de-la-publicite-lorsque-ces-imprimes-sont-non-adresses.pdf",
         "matiere": null,
         "date": null
       },
       {
-        "titre": "Taxe sur le colportage",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/15-taxe-sur-le-colportage.pdf",
-        "matiere": null,
-        "date": null
-      },
-      {
-        "titre": "Taxe sur les services funèbres",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/16-taxe-sur-les-services-funebres.pdf",
-        "matiere": null,
-        "date": null
-      },
-      {
-        "titre": "Taxe sur les panneaux fixes",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/6-taxe-sur-les-panneaux-fixes.pdf",
-        "matiere": null,
-        "date": null
-      },
-      {
-        "titre": "Taxe sur la distribution à domicile de feuilles et de cartes publicitaires non-adressés",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/8-taxe-sur-la-distribution-a-domicile-de-feuilles-et-de-cartes-publicitaires-ainsi-que-de-catalogues-et-journaux-contenant-de-la-publicite-lorsque-ces-imprimes-sont-non-adresses.pdf",
-        "matiere": null,
-        "date": null
-      },
-      {
-        "titre": "Taxe sur la construction, la reconstruction et la transformation de bâtiments",
-        "url": "https://www.watermael-boitsfort.be/fr/fichiers/taxes-reglements/taxes/11-taxe-sur-la-construction-la-reconstruction-et-la-transformation-de-batiments.pdf",
+        "titre": "Voir l'extrait du registre",
+        "url": "https://watermael-boitsfort.be/app/uploads/2026/09/11-taxe-sur-la-construction-la-reconstruction-et-la-transformation-de-batiments.pdf",
         "matiere": null,
         "date": null
       }
@@ -3080,7 +3050,7 @@
     "prochainesTaxes": []
   },
   "Woluwe-Saint-Lambert": {
-    "updatedAt": "2026-12-03T05:42:24.453Z",
+    "updatedAt": "2026-12-04T06:25:30.910Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements, primes et taxes",
@@ -3094,7 +3064,7 @@
     "note": "Page trouvée mais contenu non vérifié en détail (site nécessitait peut-être un rendu JS lors de la recherche)."
   },
   "Woluwe-Saint-Pierre": {
-    "updatedAt": "2026-12-03T05:42:27.277Z",
+    "updatedAt": "2026-12-04T06:25:33.863Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
