@@ -67,7 +67,7 @@
     }
   ],
   "Anderlecht": {
-    "updatedAt": "2026-12-04T06:24:38.142Z",
+    "updatedAt": "2026-12-05T14:45:43.373Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlement-taxe sur les agences de paris aux courses de chevaux",
@@ -571,7 +571,7 @@
     "prochainesTaxes": []
   },
   "Auderghem": {
-    "updatedAt": "2026-12-04T06:24:40.171Z",
+    "updatedAt": "2026-12-05T14:45:44.820Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
@@ -925,7 +925,7 @@
     "prochainesTaxes": []
   },
   "Berchem-Sainte-Agathe": {
-    "updatedAt": "2026-12-04T06:24:43.457Z",
+    "updatedAt": "2026-12-05T14:45:47.987Z",
     "reglementsEnVigueur": [
       {
         "titre": "Commerce : règlements, primes, taxes et redevances",
@@ -1633,7 +1633,7 @@
     "prochainesTaxes": []
   },
   "Ville de Bruxelles": {
-    "updatedAt": "2026-12-04T06:24:44.898Z",
+    "updatedAt": "2026-12-05T14:45:50.270Z",
     "reglementsEnVigueur": [
       {
         "titre": "Centimes additionnels à la taxe régionale sur les établissements d'hébergement touristique pour l'exercice 2027 - principe",
@@ -1921,27 +1921,27 @@
     "prochainesTaxes": []
   },
   "Etterbeek": {
-    "updatedAt": "2026-12-04T06:24:46.641Z",
+    "updatedAt": "2026-12-05T14:45:51.274Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous une rubrique 'emploi et commerce' inhabituelle : à vérifier que c'est bien la bonne page."
   },
   "Evere": {
-    "updatedAt": "2026-12-04T06:24:51.395Z",
+    "updatedAt": "2026-12-05T14:45:55.739Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous 'actualité' : pourrait être une brève plutôt que la liste complète des règlements."
   },
   "Forest": {
-    "updatedAt": "2026-12-04T06:24:55.731Z",
+    "updatedAt": "2026-12-05T14:45:59.246Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "HTTP 404 pour https://www.forest.brussels/fr/services-communaux/finances-communales/reglements-taxes"
   },
   "Ganshoren": {
-    "updatedAt": "2026-12-04T06:24:59.083Z",
+    "updatedAt": "2026-12-05T14:46:02.697Z",
     "reglementsEnVigueur": [
       {
         "titre": "Téléchargez les documents Taxes, redevances et impôts",
@@ -1955,7 +1955,7 @@
     "note": "Pas trouvé de page dédiée 'règlements-taxes' ; be.brussels renvoie vers publi.irisnet.be (non scrapable, cf. notes précédentes) pour cette commune."
   },
   "Ixelles": {
-    "updatedAt": "2026-12-04T06:25:00.819Z",
+    "updatedAt": "2026-12-05T14:46:03.973Z",
     "reglementsEnVigueur": [
       {
         "titre": "Ordonnance relative à l'établissement, au recouvrement et au contentieux en matière des taxes communales",
@@ -2249,20 +2249,20 @@
     "prochainesTaxes": []
   },
   "Jette": {
-    "updatedAt": "2026-12-04T06:25:03.638Z",
+    "updatedAt": "2026-12-05T14:46:05.742Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "low",
     "note": "Pas trouvé de sous-page 'taxes' précise ; page d'accueil seulement, à affiner."
   },
   "Koekelberg": {
-    "updatedAt": "2026-12-04T06:25:04.138Z",
+    "updatedAt": "2026-12-05T14:46:06.243Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "Le site officiel indique explicitement que les règlements ne sont consultables que sur rendez-vous au secrétariat communal (pas de publication en ligne). Aucune URL exploitable trouvée."
   },
   "Molenbeek-Saint-Jean": {
-    "updatedAt": "2026-12-04T06:25:07.298Z",
+    "updatedAt": "2026-12-05T14:46:08.829Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes et recettes",
@@ -2274,7 +2274,7 @@
     "prochainesTaxes": []
   },
   "Saint-Gilles": {
-    "updatedAt": "2026-12-04T06:25:10.635Z",
+    "updatedAt": "2026-12-05T14:46:11.175Z",
     "reglementsEnVigueur": [
       {
         "titre": "Liste des taxes",
@@ -2508,7 +2508,7 @@
     "prochainesTaxes": []
   },
   "Saint-Josse-ten-Noode": {
-    "updatedAt": "2026-12-04T06:25:11.988Z",
+    "updatedAt": "2026-12-05T14:46:12.723Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements & Taxes",
@@ -2750,7 +2750,7 @@
     "note": "URL FR devinée par analogie avec la version anglaise (sjtn.brussels/en/municipality/regulations-taxes) : à vérifier."
   },
   "Schaerbeek": {
-    "updatedAt": "2026-12-04T06:25:13.755Z",
+    "updatedAt": "2026-12-05T14:46:14.309Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes & Redevances",
@@ -2768,13 +2768,13 @@
     "prochainesTaxes": []
   },
   "Uccle": {
-    "updatedAt": "2026-12-04T06:25:24.752Z",
+    "updatedAt": "2026-12-05T14:46:25.302Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "fetch failed"
   },
   "Watermael-Boitsfort": {
-    "updatedAt": "2026-12-04T06:25:29.517Z",
+    "updatedAt": "2026-12-05T14:46:27.996Z",
     "reglementsEnVigueur": [
       {
         "titre": "Redevances",
@@ -3050,7 +3050,7 @@
     "prochainesTaxes": []
   },
   "Woluwe-Saint-Lambert": {
-    "updatedAt": "2026-12-04T06:25:30.910Z",
+    "updatedAt": "2026-12-05T14:46:29.572Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements, primes et taxes",
@@ -3064,7 +3064,7 @@
     "note": "Page trouvée mais contenu non vérifié en détail (site nécessitait peut-être un rendu JS lors de la recherche)."
   },
   "Woluwe-Saint-Pierre": {
-    "updatedAt": "2026-12-04T06:25:33.863Z",
+    "updatedAt": "2026-12-05T14:46:32.245Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
