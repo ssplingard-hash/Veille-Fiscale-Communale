@@ -67,7 +67,7 @@
     }
   ],
   "Anderlecht": {
-    "updatedAt": "2026-12-06T14:44:49.583Z",
+    "updatedAt": "2026-12-07T17:37:08.951Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlement-taxe sur les agences de paris aux courses de chevaux",
@@ -571,7 +571,7 @@
     "prochainesTaxes": []
   },
   "Auderghem": {
-    "updatedAt": "2026-12-06T14:44:51.469Z",
+    "updatedAt": "2026-12-07T17:37:10.847Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
@@ -925,7 +925,7 @@
     "prochainesTaxes": []
   },
   "Berchem-Sainte-Agathe": {
-    "updatedAt": "2026-12-06T14:44:54.703Z",
+    "updatedAt": "2026-12-07T17:37:13.974Z",
     "reglementsEnVigueur": [
       {
         "titre": "Commerce : règlements, primes, taxes et redevances",
@@ -1633,7 +1633,7 @@
     "prochainesTaxes": []
   },
   "Ville de Bruxelles": {
-    "updatedAt": "2026-12-06T14:44:56.201Z",
+    "updatedAt": "2026-12-07T17:37:15.478Z",
     "reglementsEnVigueur": [
       {
         "titre": "Centimes additionnels à la taxe régionale sur les établissements d'hébergement touristique pour l'exercice 2027 - principe",
@@ -1921,34 +1921,41 @@
     "prochainesTaxes": []
   },
   "Etterbeek": {
-    "updatedAt": "2026-12-06T14:44:57.931Z",
+    "updatedAt": "2026-12-07T17:37:16.740Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous une rubrique 'emploi et commerce' inhabituelle : à vérifier que c'est bien la bonne page."
   },
   "Evere": {
-    "updatedAt": "2026-12-06T14:45:03.471Z",
+    "updatedAt": "2026-12-07T17:37:23.234Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous 'actualité' : pourrait être une brève plutôt que la liste complète des règlements."
   },
   "Forest": {
-    "updatedAt": "2026-12-06T14:45:07.402Z",
+    "updatedAt": "2026-12-07T17:37:27.685Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "HTTP 404 pour https://www.forest.brussels/fr/services-communaux/finances-communales/reglements-taxes"
   },
   "Ganshoren": {
-    "updatedAt": "2026-12-06T14:45:09.266Z",
-    "reglementsEnVigueur": [],
+    "updatedAt": "2026-12-07T17:37:29.827Z",
+    "reglementsEnVigueur": [
+      {
+        "titre": "Téléchargez les documents Taxes, redevances et impôts",
+        "url": "https://publi.irisnet.be/web/category?vipKey=Cb02fb3dd-8130-4e13-9282-065ac2bccc4f",
+        "matiere": null,
+        "date": null
+      }
+    ],
     "prochainesTaxes": [],
     "confidence": "low",
     "note": "Pas trouvé de page dédiée 'règlements-taxes' ; be.brussels renvoie vers publi.irisnet.be (non scrapable, cf. notes précédentes) pour cette commune."
   },
   "Ixelles": {
-    "updatedAt": "2026-12-06T14:45:11.101Z",
+    "updatedAt": "2026-12-07T17:37:31.631Z",
     "reglementsEnVigueur": [
       {
         "titre": "Ordonnance relative à l'établissement, au recouvrement et au contentieux en matière des taxes communales",
@@ -2242,20 +2249,20 @@
     "prochainesTaxes": []
   },
   "Jette": {
-    "updatedAt": "2026-12-06T14:45:13.023Z",
+    "updatedAt": "2026-12-07T17:37:33.941Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "low",
     "note": "Pas trouvé de sous-page 'taxes' précise ; page d'accueil seulement, à affiner."
   },
   "Koekelberg": {
-    "updatedAt": "2026-12-06T14:45:13.523Z",
+    "updatedAt": "2026-12-07T17:37:34.442Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "Le site officiel indique explicitement que les règlements ne sont consultables que sur rendez-vous au secrétariat communal (pas de publication en ligne). Aucune URL exploitable trouvée."
   },
   "Molenbeek-Saint-Jean": {
-    "updatedAt": "2026-12-06T14:45:16.651Z",
+    "updatedAt": "2026-12-07T17:37:37.551Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes et recettes",
@@ -2267,7 +2274,7 @@
     "prochainesTaxes": []
   },
   "Saint-Gilles": {
-    "updatedAt": "2026-12-06T14:45:19.558Z",
+    "updatedAt": "2026-12-07T17:37:40.374Z",
     "reglementsEnVigueur": [
       {
         "titre": "Liste des taxes",
@@ -2501,7 +2508,7 @@
     "prochainesTaxes": []
   },
   "Saint-Josse-ten-Noode": {
-    "updatedAt": "2026-12-06T14:45:21.120Z",
+    "updatedAt": "2026-12-07T17:37:41.762Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements & Taxes",
@@ -2743,7 +2750,7 @@
     "note": "URL FR devinée par analogie avec la version anglaise (sjtn.brussels/en/municipality/regulations-taxes) : à vérifier."
   },
   "Schaerbeek": {
-    "updatedAt": "2026-12-06T14:45:22.983Z",
+    "updatedAt": "2026-12-07T17:37:43.609Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes & Redevances",
@@ -2761,13 +2768,13 @@
     "prochainesTaxes": []
   },
   "Uccle": {
-    "updatedAt": "2026-12-06T14:45:33.975Z",
+    "updatedAt": "2026-12-07T17:37:54.604Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "fetch failed"
   },
   "Watermael-Boitsfort": {
-    "updatedAt": "2026-12-06T14:45:38.442Z",
+    "updatedAt": "2026-12-07T17:37:58.970Z",
     "reglementsEnVigueur": [
       {
         "titre": "Redevances",
@@ -3043,7 +3050,7 @@
     "prochainesTaxes": []
   },
   "Woluwe-Saint-Lambert": {
-    "updatedAt": "2026-12-06T14:45:39.889Z",
+    "updatedAt": "2026-12-07T17:38:00.537Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements, primes et taxes",
@@ -3057,7 +3064,7 @@
     "note": "Page trouvée mais contenu non vérifié en détail (site nécessitait peut-être un rendu JS lors de la recherche)."
   },
   "Woluwe-Saint-Pierre": {
-    "updatedAt": "2026-12-06T14:45:42.160Z",
+    "updatedAt": "2026-12-07T17:38:02.536Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
@@ -3067,7 +3074,7 @@
       },
       {
         "titre": "Règlement",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Additionnelle-precompte-immobilier-4.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Additionnelle-precompte-immobilier-5.pdf",
         "matiere": null,
         "date": null
       },
@@ -3097,7 +3104,7 @@
       },
       {
         "titre": "Taxe relative aux établissements bancaires et assimilés ainsi que sur les appareils permettant d’effectuer automatiquement toute opération de banque",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Etablissements-bancaires-et-appareils-2.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Etablissements-bancaires-et-appareils-3.pdf",
         "matiere": null,
         "date": null
       },
@@ -3109,7 +3116,7 @@
       },
       {
         "titre": "Taxe relative aux immeubles ayant une affectation de bureau",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Immeubles-affectation-de-bureaux-2.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Immeubles-affectation-de-bureaux-3.pdf",
         "matiere": null,
         "date": null
       },
@@ -3163,13 +3170,13 @@
       },
       {
         "titre": "Taxe relative aux permis d’urbanisme",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Permis-durbanisme-1.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Permis-durbanisme-2.pdf",
         "matiere": null,
         "date": null
       },
       {
         "titre": "Taxe relative à la délivrance de documents administratifs",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Delivrance-documents-administratifs-5.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Delivrance-documents-administratifs-6.pdf",
         "matiere": null,
         "date": null
       },
@@ -3193,7 +3200,7 @@
       },
       {
         "titre": "Redevance sur les prestations directes aux secteurs privé et public",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Prestations-directes-aux-secteurs-prive-et-public-2.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Prestations-directes-aux-secteurs-prive-et-public-3.pdf",
         "matiere": null,
         "date": null
       },
@@ -3211,7 +3218,7 @@
       },
       {
         "titre": "Redevance relative aux prestations à l’occasion des célébrations de mariage",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Prestations-celebrations-mariages.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Prestations-celebrations-mariages-1.pdf",
         "matiere": null,
         "date": null
       },
@@ -3235,7 +3242,7 @@
       },
       {
         "titre": "Redevance relative à l’occupation temporaire de la voie publique",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Occupation-temporaire-v.p.-redevance.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Occupation-temporaire-v.p.-redevance-1.pdf",
         "matiere": null,
         "date": null
       },
