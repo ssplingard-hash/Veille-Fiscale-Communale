@@ -67,7 +67,7 @@
     }
   ],
   "Anderlecht": {
-    "updatedAt": "2026-12-07T17:37:08.951Z",
+    "updatedAt": "2026-12-08T17:14:45.237Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlement-taxe sur les agences de paris aux courses de chevaux",
@@ -571,7 +571,7 @@
     "prochainesTaxes": []
   },
   "Auderghem": {
-    "updatedAt": "2026-12-07T17:37:10.847Z",
+    "updatedAt": "2026-12-08T17:14:47.098Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
@@ -925,7 +925,7 @@
     "prochainesTaxes": []
   },
   "Berchem-Sainte-Agathe": {
-    "updatedAt": "2026-12-07T17:37:13.974Z",
+    "updatedAt": "2026-12-08T17:14:50.064Z",
     "reglementsEnVigueur": [
       {
         "titre": "Commerce : règlements, primes, taxes et redevances",
@@ -1633,7 +1633,7 @@
     "prochainesTaxes": []
   },
   "Ville de Bruxelles": {
-    "updatedAt": "2026-12-07T17:37:15.478Z",
+    "updatedAt": "2026-12-08T17:14:51.757Z",
     "reglementsEnVigueur": [
       {
         "titre": "Centimes additionnels à la taxe régionale sur les établissements d'hébergement touristique pour l'exercice 2027 - principe",
@@ -1921,27 +1921,27 @@
     "prochainesTaxes": []
   },
   "Etterbeek": {
-    "updatedAt": "2026-12-07T17:37:16.740Z",
+    "updatedAt": "2026-12-08T17:14:53.366Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous une rubrique 'emploi et commerce' inhabituelle : à vérifier que c'est bien la bonne page."
   },
   "Evere": {
-    "updatedAt": "2026-12-07T17:37:23.234Z",
+    "updatedAt": "2026-12-08T17:14:58.212Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "medium",
     "note": "Page trouvée sous 'actualité' : pourrait être une brève plutôt que la liste complète des règlements."
   },
   "Forest": {
-    "updatedAt": "2026-12-07T17:37:27.685Z",
+    "updatedAt": "2026-12-08T17:15:02.377Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "HTTP 404 pour https://www.forest.brussels/fr/services-communaux/finances-communales/reglements-taxes"
   },
   "Ganshoren": {
-    "updatedAt": "2026-12-07T17:37:29.827Z",
+    "updatedAt": "2026-12-08T17:15:04.535Z",
     "reglementsEnVigueur": [
       {
         "titre": "Téléchargez les documents Taxes, redevances et impôts",
@@ -1955,7 +1955,7 @@
     "note": "Pas trouvé de page dédiée 'règlements-taxes' ; be.brussels renvoie vers publi.irisnet.be (non scrapable, cf. notes précédentes) pour cette commune."
   },
   "Ixelles": {
-    "updatedAt": "2026-12-07T17:37:31.631Z",
+    "updatedAt": "2026-12-08T17:15:06.139Z",
     "reglementsEnVigueur": [
       {
         "titre": "Ordonnance relative à l'établissement, au recouvrement et au contentieux en matière des taxes communales",
@@ -2249,20 +2249,20 @@
     "prochainesTaxes": []
   },
   "Jette": {
-    "updatedAt": "2026-12-07T17:37:33.941Z",
+    "updatedAt": "2026-12-08T17:15:07.826Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "confidence": "low",
     "note": "Pas trouvé de sous-page 'taxes' précise ; page d'accueil seulement, à affiner."
   },
   "Koekelberg": {
-    "updatedAt": "2026-12-07T17:37:34.442Z",
+    "updatedAt": "2026-12-08T17:15:08.327Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "Le site officiel indique explicitement que les règlements ne sont consultables que sur rendez-vous au secrétariat communal (pas de publication en ligne). Aucune URL exploitable trouvée."
   },
   "Molenbeek-Saint-Jean": {
-    "updatedAt": "2026-12-07T17:37:37.551Z",
+    "updatedAt": "2026-12-08T17:15:12.714Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes et recettes",
@@ -2274,7 +2274,7 @@
     "prochainesTaxes": []
   },
   "Saint-Gilles": {
-    "updatedAt": "2026-12-07T17:37:40.374Z",
+    "updatedAt": "2026-12-08T17:15:16.627Z",
     "reglementsEnVigueur": [
       {
         "titre": "Liste des taxes",
@@ -2508,7 +2508,7 @@
     "prochainesTaxes": []
   },
   "Saint-Josse-ten-Noode": {
-    "updatedAt": "2026-12-07T17:37:41.762Z",
+    "updatedAt": "2026-12-08T17:15:18.302Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements & Taxes",
@@ -2750,7 +2750,7 @@
     "note": "URL FR devinée par analogie avec la version anglaise (sjtn.brussels/en/municipality/regulations-taxes) : à vérifier."
   },
   "Schaerbeek": {
-    "updatedAt": "2026-12-07T17:37:43.609Z",
+    "updatedAt": "2026-12-08T17:15:20.297Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes & Redevances",
@@ -2768,13 +2768,13 @@
     "prochainesTaxes": []
   },
   "Uccle": {
-    "updatedAt": "2026-12-07T17:37:54.604Z",
+    "updatedAt": "2026-12-08T17:15:31.293Z",
     "reglementsEnVigueur": [],
     "prochainesTaxes": [],
     "error": "fetch failed"
   },
   "Watermael-Boitsfort": {
-    "updatedAt": "2026-12-07T17:37:58.970Z",
+    "updatedAt": "2026-12-08T17:15:35.746Z",
     "reglementsEnVigueur": [
       {
         "titre": "Redevances",
@@ -3050,7 +3050,7 @@
     "prochainesTaxes": []
   },
   "Woluwe-Saint-Lambert": {
-    "updatedAt": "2026-12-07T17:38:00.537Z",
+    "updatedAt": "2026-12-08T17:15:37.199Z",
     "reglementsEnVigueur": [
       {
         "titre": "Règlements, primes et taxes",
@@ -3064,7 +3064,7 @@
     "note": "Page trouvée mais contenu non vérifié en détail (site nécessitait peut-être un rendu JS lors de la recherche)."
   },
   "Woluwe-Saint-Pierre": {
-    "updatedAt": "2026-12-07T17:38:02.536Z",
+    "updatedAt": "2026-12-08T17:15:40.060Z",
     "reglementsEnVigueur": [
       {
         "titre": "Taxes",
@@ -3181,8 +3181,8 @@
         "date": null
       },
       {
-        "titre": "Taxe relative aux exhumations",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Exhumations.pdf",
+        "titre": "Taxe relative aux exhumations, aux formalités administratives lors d’un décès et aux ouvertures de concessions en caveau",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Exhumations-formalites-lors-dun-deces-et-ouvertures-de-concessions-en-caveau.pdf",
         "matiere": null,
         "date": null
       },
@@ -3224,7 +3224,7 @@
       },
       {
         "titre": "Redevance relative aux concessions de sépulture, aux plaques commémoratives et à la morgue communale",
-        "url": "https://www.woluwe1150.be/app/uploads/2013/02/Concessions-de-sepulture-plaques-commemoratives-et-morgue-communale.pdf",
+        "url": "https://woluwe1150.be/app/uploads/2013/02/Concessions-de-sepulture-plaques-commemoratives-et-morgue-communale-1.pdf",
         "matiere": null,
         "date": null
       },
